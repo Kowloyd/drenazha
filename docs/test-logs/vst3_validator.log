@@ -1,0 +1,177 @@
+1. Scan
+  [PASS] VST3 scanned: DRENAZHA 1.0.0 instrument=1
+2. Instantiate & layout
+  [PASS] instance created 
+  [PASS] stereo out, no audio input
+  [PASS] accepts + produces MIDI
+  [PASS] 300 programs, #0 = AMBER - Topla Lampa
+  [PASS] parameters exposed: 2203
+3. Prepare / process at several rates and block sizes
+  [PASS] 44100 Hz / 32: peak 0.115
+  [PASS] 44100 Hz / 256: peak 0.145
+  [PASS] 44100 Hz / 1024: peak 0.127
+  [PASS] 44100 Hz / 4096: peak 0.133
+  [PASS] 48000 Hz / 32: peak 0.139
+  [PASS] 48000 Hz / 256: peak 0.115
+  [PASS] 48000 Hz / 1024: peak 0.140
+  [PASS] 48000 Hz / 4096: peak 0.123
+  [PASS] 96000 Hz / 32: peak 0.140
+  [PASS] 96000 Hz / 256: peak 0.142
+  [PASS] 96000 Hz / 1024: peak 0.134
+  [PASS] 96000 Hz / 4096: peak 0.134
+4. All 300 programs: load, play chord, level
+  [PASS] all programs sound, no NaN, none reaches 0 dBFS with 8 voices @127 (max peak 0.884)
+5. MIDI out: thru + arpeggiator notes, synced to host
+  [PASS] arp notes at 1/16, 120 BPM over 1.0 s (expected 8): 8
+  [PASS] CC passed thru
+  [PASS] every arp note-on has a note-off (8)
+6. Automation (host parameter changes reach the DSP)
+  [PASS] found 'Filter cutoff' and 'Master'
+  [PASS] patch level automation: 0.128 -> 0.0043
+     plugin-side master = 0.0
+  [PASS] Master automation: 0.114 -> 0.0052 (param now -inf dB)
+  [PASS] text<->value: '862 Hz', '1.50 k' -> 1.50 kHz
+7. State save / restore (sound, MIDI map, zoom), program-change robustness
+  [PASS] edited parameter restored in a new instance (0.770)
+  [PASS] current program restored (30)
+  [PASS] host re-selecting the same program does not wipe the restored edit
+  [PASS] selecting another program loads it
+  [PASS] duplicated instance is independent (instance B silent while A plays)
+8. Bypass / reset
+  [PASS] bypassed output is silent
+  [PASS] no hanging voice after bypass (tail 0.000075, peak after 0.070)
+  [PASS] reset() accepted
+9. Editor: open; zoom 50-150 % (rendered + hit-tested inside the plugin)
+  [PASS] editor created, size 1900 x 1060
+  [PASS] zoom 50 %: editor 950 x 530 OK, snapshot 950 x 530, mouse hit-test 121 / 121 OK
+  [PASS] zoom 75 %: editor 1425 x 795 OK, snapshot 1425 x 795, mouse hit-test 121 / 121 OK
+  [PASS] zoom 100 %: editor 1900 x 1060 OK, snapshot 1900 x 1060, mouse hit-test 121 / 121 OK
+  [PASS] zoom 125 %: editor 2375 x 1325 OK, snapshot 2375 x 1325, mouse hit-test 121 / 121 OK
+  [PASS] zoom 150 %: editor 2850 x 1590 OK, snapshot 2850 x 1590, mouse hit-test 121 / 121 OK
+  [PASS] GUI mouse -> parameter: 122 / 122 controls moved their parameter
+  [PASS] parameters without a GUI control: 0
+  [PASS] midi_ch      PASS  Omni  ->  16
+  [PASS] midi_out     PASS  Thru+Arp  ->  Arp
+  [PASS] patch_lvl    PASS  -3.2 dB  ->  +5.6 dB
+  [PASS] master       PASS  0.0 dB  ->  -8.5 dB
+  [PASS] o1_wave      PASS  Trougao-pila  ->  Sinus
+  [PASS] o1_oct       PASS  0  ->  +1
+  [PASS] o1_semi      PASS  0  ->  +7
+  [PASS] o1_fine      PASS  0 ct  ->  +55 ct
+  [PASS] o2_wave      PASS  Pila  ->  Sinus
+  [PASS] o2_oct       PASS  0  ->  +1
+  [PASS] o2_semi      PASS  0  ->  +7
+  [PASS] o2_fine      PASS  -8 ct  ->  +47 ct
+  [PASS] o3_wave      PASS  Kvadrat  ->  Sinus
+  [PASS] o3_oct       PASS  0  ->  +1
+  [PASS] o3_semi      PASS  0  ->  +7
+  [PASS] o3_fine      PASS  -5 ct  ->  +50 ct
+  [PASS] o3_lfo       PASS  Audio  ->  LFO
+  [PASS] o3_lforate   PASS  0.30 Hz  ->  3.0 Hz
+  [PASS] nz_src       PASS  Bijeli  ->  Puls
+  [PASS] nz_a         PASS  50 %  ->  77 %
+  [PASS] nz_b         PASS  50 %  ->  77 %
+  [PASS] nz_c         PASS  30 %  ->  57 %
+  [PASS] nz_sync      PASS  DAW  ->  Slobodno
+  [PASS] nz_bpm       PASS  120 BPM  ->  175 BPM
+  [PASS] nz_div       PASS  1/8  ->  1/4T
+  [PASS] sm_src       PASS  Staklena flauta  ->  Korisnicki
+  [PASS] sm_root      PASS  C4  ->  G#5
+  [PASS] sm_start     PASS  10 %  ->  37 %
+  [PASS] sm_loop      PASS  59 %  ->  32 %
+  [PASS] sm_xfade     PASS  30 %  ->  57 %
+  [PASS] sm_scan      PASS  0 %  ->  27 %
+  [PASS] mx_o1        PASS  80 %  ->  7 %
+  [PASS] mx_o1on      PASS  On  ->  Off
+  [PASS] mx_o2        PASS  70 %  ->  7 %
+  [PASS] mx_o2on      PASS  On  ->  Off
+  [PASS] mx_o3        PASS  0 %  ->  89 %
+  [PASS] mx_o3on      PASS  On  ->  Off
+  [PASS] mx_nz        PASS  0 %  ->  89 %
+  [PASS] mx_nzon      PASS  Off  ->  On
+  [PASS] mx_sm        PASS  0 %  ->  89 %
+  [PASS] mx_smon      PASS  On  ->  Off
+  [PASS] mod_mix      PASS  0 %  ->  27 %
+  [PASS] mod_osc      PASS  0 %  ->  27 %
+  [PASS] mod_flt      PASS  0 %  ->  27 %
+  [PASS] tune         PASS  0 ct  ->  +55 ct
+  [PASS] analog       PASS  55 %  ->  28 %
+  [PASS] mod_whl      PASS  On  ->  Off
+  [PASS] gl_time      PASS  223 ms  ->  1.35 s
+  [PASS] gl_range     PASS  0 st  ->  +13 st
+  [PASS] gl_mode      PASS  Legato  ->  Uvijek
+  [PASS] f_type       PASS  Lestvica 24  ->  Diodni 12
+  [PASS] f_cut        PASS  2.17 kHz  ->  173 Hz
+  [PASS] f_res        PASS  77 %  ->  50 %
+  [PASS] f_env        PASS  +51 %  ->  -4 %
+  [PASS] f_key        PASS  50 %  ->  77 %
+  [PASS] f_drive      PASS  25 %  ->  52 %
+  [PASS] f_a          PASS  10 ms  ->  384 ms
+  [PASS] f_d          PASS  585 ms  ->  3.45 s
+  [PASS] f_s          PASS  30 %  ->  57 %
+  [PASS] f_r          PASS  800 ms  ->  5.04 s
+  [PASS] a_a          PASS  10 ms  ->  474 ms
+  [PASS] a_d          PASS  1.20 s  ->  99 ms
+  [PASS] a_s          PASS  80 %  ->  53 %
+  [PASS] a_r          PASS  600 ms  ->  4.73 s
+  [PASS] a_vel        PASS  40 %  ->  67 %
+  [PASS] fg_on        PASS  On  ->  Off
+  [PASS] fg_scale     PASS  Prirodni  ->  Oktave
+  [PASS] fg_thr       PASS  22 %  ->  49 %
+  [PASS] fg_sens      PASS  70 %  ->  43 %
+  [PASS] fg_max       PASS  8  ->  5
+  [PASS] fg_bow       PASS  35 %  ->  62 %
+  [PASS] fg_glide     PASS  Skok  ->  Klizanje
+  [PASS] mem_mix      PASS  10 %  ->  37 %
+  [PASS] mem_dens     PASS  10.0 /s  ->  20.6 /s
+  [PASS] mem_grain    PASS  350 ms  ->  832 ms
+  [PASS] mem_freeze   PASS  Off  ->  On
+  [PASS] bend_up      PASS  +2 st  ->  +9 st
+  [PASS] bend_dn      PASS  -2 st  ->  -9 st
+  [PASS] rb_pos       PASS  50 %  ->  13 % (while touched; released -> 50 %)
+  [PASS] rb_mode      PASS  Bend  ->  Sviranje
+  [PASS] rb_range     PASS  12 st  ->  25 st
+  [PASS] mpe_on       PASS  Off  ->  On
+  [PASS] mpe_bend     PASS  48 st  ->  74 st
+  [PASS] hold         PASS  Off  ->  On
+  [PASS] ar_on        PASS  Off  ->  On
+  [PASS] hold         PASS  Off  ->  On
+  [PASS] ar_sync      PASS  Sync  ->  Free
+  [PASS] ar_gate      PASS  47 %  ->  75 %
+  [PASS] ar_div       PASS  1/16  ->  1/4T
+  [PASS] ar_rate      PASS  6.0 Hz  ->  1.3 Hz
+  [PASS] ar_mode      PASS  Up  ->  Random
+  [PASS] ar_oct       PASS  +1  ->  +4
+  [PASS] tb_drive     PASS  72 %  ->  45 %
+  [PASS] tb_heat      PASS  48 %  ->  75 %
+  [PASS] st_width     PASS  70 %  ->  43 %
+  [PASS] rv_mix       PASS  29 %  ->  57 %
+  [PASS] rv_size      PASS  60 %  ->  33 %
+  [PASS] ch_on        PASS  Off  ->  On
+  [PASS] ch_mode      PASS  Density  ->  Random
+  [PASS] ch_quant     PASS  Semitones  ->  Free
+  [PASS] ch_fbtype    PASS  Reprocess  ->  Grain Repeat
+  [PASS] ch_div       PASS  1/4  ->  1/8.
+  [PASS] ch_sync      PASS  Free  ->  Sync
+  [PASS] ch_stereo    PASS  Stereo  ->  Mono
+  [PASS] ch_freeze    PASS  Off  ->  On
+  [PASS] ch_delay     PASS  450 ms  ->  62 ms
+  [PASS] ch_grain     PASS  100 ms  ->  19 ms
+  [PASS] ch_dens      PASS  14.0 /s  ->  2.3 /s
+  [PASS] ch_pitch     PASS  0.0 st  ->  +6.5 st
+  [PASS] ch_mod       PASS  50 %  ->  77 %
+  [PASS] ch_fb        PASS  35 %  ->  62 %
+  [PASS] ch_tone      PASS  7.00 kHz  ->  1.75 kHz
+  [PASS] ch_locut     PASS  20 Hz  ->  42 Hz
+  [PASS] ch_hicut     PASS  20.0 kHz  ->  10.3 kHz
+  [PASS] ch_blend     PASS  35 %  ->  62 %
+  [PASS] ch_spread    PASS  50 %  ->  77 %
+  [PASS] co_on        PASS  Off  ->  On
+  [PASS] co_rate      PASS  0.45 Hz  ->  2.2 Hz
+  [PASS] co_depth     PASS  45 %  ->  72 %
+  [PASS] co_mix       PASS  45 %  ->  72 %
+  [PASS] co_fb        PASS  14 %  ->  42 %
+  [PASS] co_width     PASS  80 %  ->  53 %
+  [PASS] zoom + MIDI map stored in plugin state (uiScale=1.0)
+
+RESULT: 165 passed, 0 failed

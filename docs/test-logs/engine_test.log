@@ -1,0 +1,54 @@
+DRENAZHA engine test
+====================
+PASS  Note On / Note Off                                   active after on 1, after off 0
+PASS  Tuning (C4)                                          261.6 Hz
+PASS  Velocity response                                    vel 32: 0.02518, vel 127: 0.1004
+PASS  Pitch bend +2 / -24 st                               493.9 Hz (exp 493.9), 110 Hz (exp 110)
+PASS  Mod wheel (OSC 3 LFO -> pitch)                       pitch ratio wheel 0: 1, wheel 127: 1.414
+PASS  Sustain pedal (CC64)                                 held 1, after pedal up 0
+PASS  8 voices + stealing, no overload                     active 8, peak 0.4989
+PASS  No stuck notes after 9 on / 9 off                    0 active
+PASS  HOLD (latch, new chord replaces, off releases)       held 2, after new chord 1, after HOLD off 0
+PASS  HOLD off keeps physically held keys                  1 then 0
+PASS  Arpeggiator: tempo sync 1/16, UP, 2 octaves          8 steps, max grid error 0 samples, order 60 64 67 72 76 79
+PASS  Arp UP (free rate)                                   60 64 67 60 64 67 60 64 67 60 64 
+PASS  Arp DOWN                                             67 64 60 67 64 60 67 64 60 67 64 
+PASS  Arp UP/DOWN                                          60 64 67 64 60 64 67 64 60 64 67 
+PASS  Arp RANDOM                                           67 67 64 67 64 67 60 60 67 60 67 
+PASS  Arp + HOLD latch, arp off -> silence                 8 latched steps, 1 note-offs sent, 0 voices left
+PASS  Glide RANGE +12 st, time 0.5 s                       585.6 Hz -> 220.1 Hz (target 220)
+PASS  Glide on OSC 1-3 + sampler only (by design)          noise is a shared unpitched source
+PASS  MPE per-note pressure -> flageolets                  pressed note harmonic 8, other note 1
+PASS  Flageolet scale Prirodni full pressure               harmonic 8
+PASS  Flageolet scale Oktave full pressure                 harmonic 8
+PASS  Flageolet scale Kvinte full pressure                 harmonic 6
+PASS  Flageolet scale Gitara full pressure                 harmonic 5
+PASS  Flageolet scale Neparni full pressure                harmonic 7
+PASS  Waveform 0                                           peak 0.1003
+PASS  Waveform 1                                           peak 0.09782
+PASS  Waveform 2                                           peak 0.1075
+PASS  Waveform 3                                           peak 0.1274
+PASS  Waveform 4                                           peak 0.1393
+PASS  Waveform 5                                           peak 0.1664
+PASS  Waveform 6                                           peak 0.1734
+PASS  Waveform 7                                           peak 0.04804
+PASS  Noise source 0                                       peak 0.06977
+PASS  Noise source 1                                       peak 0.2381
+PASS  Noise source 2                                       peak 0.06393
+PASS  Noise source 3                                       peak 0.07651
+PASS  Noise source 4                                       peak 0.07131
+PASS  Sampler built-in 0                                   peak 0.04955
+PASS  Sampler built-in 1                                   peak 0.04892
+PASS  Sampler built-in 2                                   peak 0.03565
+PASS  Sampler built-in 3                                   peak 0.04864
+PASS  User sample (44.1 kHz file, root A4)                 439.8 Hz
+PASS  SJECANJE records / FREEZE                            fill 0.2 -> 0.2 while frozen
+PASS  CHESTITKA! on changes the output                     mean |diff| 0.02161
+PASS  Chorus on changes the output                         mean |diff| 0.02295
+PASS  Master FX on/off without clicks                      max step 0.01059 (sine slope 0.009215)
+PASS  44.1 / 48 / 96 kHz x blocks 32 / 64 / 512 / 1024     finite, no overs
+PASS  No denormal output after 20 s of tail                0 subnormal samples
+PASS  MIDI Learn: learn, move, save/restore, reassign, clear 21:f_cut;
+
+49 passed, 0 failed
+engine exit 0

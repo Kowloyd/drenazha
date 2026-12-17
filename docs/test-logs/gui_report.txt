@@ -1,0 +1,131 @@
+zoom 50 %: editor 950 x 530 OK, snapshot 950 x 530, mouse hit-test 121 / 121 OK
+zoom 75 %: editor 1425 x 795 OK, snapshot 1425 x 795, mouse hit-test 121 / 121 OK
+zoom 100 %: editor 1900 x 1060 OK, snapshot 1900 x 1060, mouse hit-test 121 / 121 OK
+zoom 125 %: editor 2375 x 1325 OK, snapshot 2375 x 1325, mouse hit-test 121 / 121 OK
+zoom 150 %: editor 2850 x 1590 OK, snapshot 2850 x 1590, mouse hit-test 121 / 121 OK
+
+GUI mouse -> parameter: 122 / 122 controls moved their parameter
+parameters without a GUI control: 0
+
+midi_ch      PASS  Omni  ->  16
+midi_out     PASS  Thru+Arp  ->  Arp
+patch_lvl    PASS  -3.2 dB  ->  +5.6 dB
+master       PASS  0.0 dB  ->  -8.5 dB
+o1_wave      PASS  Trougao-pila  ->  Sinus
+o1_oct       PASS  0  ->  +1
+o1_semi      PASS  0  ->  +7
+o1_fine      PASS  0 ct  ->  +55 ct
+o2_wave      PASS  Pila  ->  Sinus
+o2_oct       PASS  0  ->  +1
+o2_semi      PASS  0  ->  +7
+o2_fine      PASS  -8 ct  ->  +47 ct
+o3_wave      PASS  Kvadrat  ->  Sinus
+o3_oct       PASS  0  ->  +1
+o3_semi      PASS  0  ->  +7
+o3_fine      PASS  -5 ct  ->  +50 ct
+o3_lfo       PASS  Audio  ->  LFO
+o3_lforate   PASS  0.30 Hz  ->  3.0 Hz
+nz_src       PASS  Bijeli  ->  Puls
+nz_a         PASS  50 %  ->  77 %
+nz_b         PASS  50 %  ->  77 %
+nz_c         PASS  30 %  ->  57 %
+nz_sync      PASS  DAW  ->  Slobodno
+nz_bpm       PASS  120 BPM  ->  175 BPM
+nz_div       PASS  1/8  ->  1/4T
+sm_src       PASS  Staklena flauta  ->  Korisnicki
+sm_root      PASS  C4  ->  G#5
+sm_start     PASS  10 %  ->  37 %
+sm_loop      PASS  59 %  ->  32 %
+sm_xfade     PASS  30 %  ->  57 %
+sm_scan      PASS  0 %  ->  27 %
+mx_o1        PASS  80 %  ->  7 %
+mx_o1on      PASS  On  ->  Off
+mx_o2        PASS  70 %  ->  7 %
+mx_o2on      PASS  On  ->  Off
+mx_o3        PASS  0 %  ->  89 %
+mx_o3on      PASS  On  ->  Off
+mx_nz        PASS  0 %  ->  89 %
+mx_nzon      PASS  Off  ->  On
+mx_sm        PASS  0 %  ->  89 %
+mx_smon      PASS  On  ->  Off
+mod_mix      PASS  0 %  ->  27 %
+mod_osc      PASS  0 %  ->  27 %
+mod_flt      PASS  0 %  ->  27 %
+tune         PASS  0 ct  ->  +55 ct
+analog       PASS  55 %  ->  28 %
+mod_whl      PASS  On  ->  Off
+gl_time      PASS  223 ms  ->  1.35 s
+gl_range     PASS  0 st  ->  +13 st
+gl_mode      PASS  Legato  ->  Uvijek
+f_type       PASS  Lestvica 24  ->  Diodni 12
+f_cut        PASS  2.17 kHz  ->  173 Hz
+f_res        PASS  77 %  ->  50 %
+f_env        PASS  +51 %  ->  -4 %
+f_key        PASS  50 %  ->  77 %
+f_drive      PASS  25 %  ->  52 %
+f_a          PASS  10 ms  ->  384 ms
+f_d          PASS  585 ms  ->  3.45 s
+f_s          PASS  30 %  ->  57 %
+f_r          PASS  800 ms  ->  5.04 s
+a_a          PASS  10 ms  ->  474 ms
+a_d          PASS  1.20 s  ->  99 ms
+a_s          PASS  80 %  ->  53 %
+a_r          PASS  600 ms  ->  4.73 s
+a_vel        PASS  40 %  ->  67 %
+fg_on        PASS  On  ->  Off
+fg_scale     PASS  Prirodni  ->  Oktave
+fg_thr       PASS  22 %  ->  49 %
+fg_sens      PASS  70 %  ->  43 %
+fg_max       PASS  8  ->  5
+fg_bow       PASS  35 %  ->  62 %
+fg_glide     PASS  Skok  ->  Klizanje
+mem_mix      PASS  10 %  ->  37 %
+mem_dens     PASS  10.0 /s  ->  20.6 /s
+mem_grain    PASS  350 ms  ->  832 ms
+mem_freeze   PASS  Off  ->  On
+bend_up      PASS  +2 st  ->  +9 st
+bend_dn      PASS  -2 st  ->  -9 st
+rb_pos       PASS  50 %  ->  13 % (while touched; released -> 50 %)
+rb_mode      PASS  Bend  ->  Sviranje
+rb_range     PASS  12 st  ->  25 st
+mpe_on       PASS  Off  ->  On
+mpe_bend     PASS  48 st  ->  74 st
+hold         PASS  Off  ->  On
+ar_on        PASS  Off  ->  On
+hold         PASS  Off  ->  On
+ar_sync      PASS  Sync  ->  Free
+ar_gate      PASS  47 %  ->  75 %
+ar_div       PASS  1/16  ->  1/4T
+ar_rate      PASS  6.0 Hz  ->  1.3 Hz
+ar_mode      PASS  Up  ->  Random
+ar_oct       PASS  +1  ->  +4
+tb_drive     PASS  72 %  ->  45 %
+tb_heat      PASS  48 %  ->  75 %
+st_width     PASS  70 %  ->  43 %
+rv_mix       PASS  29 %  ->  57 %
+rv_size      PASS  60 %  ->  33 %
+ch_on        PASS  Off  ->  On
+ch_mode      PASS  Density  ->  Random
+ch_quant     PASS  Semitones  ->  Free
+ch_fbtype    PASS  Reprocess  ->  Grain Repeat
+ch_div       PASS  1/4  ->  1/8.
+ch_sync      PASS  Free  ->  Sync
+ch_stereo    PASS  Stereo  ->  Mono
+ch_freeze    PASS  Off  ->  On
+ch_delay     PASS  450 ms  ->  62 ms
+ch_grain     PASS  100 ms  ->  19 ms
+ch_dens      PASS  14.0 /s  ->  2.3 /s
+ch_pitch     PASS  0.0 st  ->  +6.5 st
+ch_mod       PASS  50 %  ->  77 %
+ch_fb        PASS  35 %  ->  62 %
+ch_tone      PASS  7.00 kHz  ->  1.75 kHz
+ch_locut     PASS  20 Hz  ->  42 Hz
+ch_hicut     PASS  20.0 kHz  ->  10.3 kHz
+ch_blend     PASS  35 %  ->  62 %
+ch_spread    PASS  50 %  ->  77 %
+co_on        PASS  Off  ->  On
+co_rate      PASS  0.45 Hz  ->  2.2 Hz
+co_depth     PASS  45 %  ->  72 %
+co_mix       PASS  45 %  ->  72 %
+co_fb        PASS  14 %  ->  42 %
+co_width     PASS  80 %  ->  53 %

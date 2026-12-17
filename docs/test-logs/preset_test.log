@@ -1,0 +1,306 @@
+DRENAZHA factory preset test (300 presets)
+  1 AMBER    Topla Lampa                peak   -6.0 dBFS 
+  2 AMBER    Jantarna Vatra             peak   -6.0 dBFS 
+  3 AMBER    Medena Struna              peak   -6.0 dBFS 
+  4 AMBER    Lampaska Zora              peak   -6.0 dBFS 
+  5 AMBER    Hrastova Plima             peak   -6.0 dBFS 
+  6 AMBER    Zlatna Polja               peak   -6.0 dBFS 
+  7 AMBER    Smolasta Orgulja           peak   -6.0 dBFS 
+  8 AMBER    Sumrakna Peca              peak   -6.0 dBFS 
+  9 AMBER    Bakarna Dolina             peak   -6.0 dBFS 
+ 10 AMBER    Ilovaca Rijeka             peak   -6.0 dBFS 
+ 11 AMBER    Topla Kosnica              peak   -6.0 dBFS 
+ 12 AMBER    Jantarna Lampa             peak   -6.0 dBFS 
+ 13 AMBER    Medena Vatra               peak   -6.0 dBFS 
+ 14 AMBER    Lampaska Struna            peak   -6.0 dBFS 
+ 15 AMBER    Hrastova Zora              peak   -6.0 dBFS 
+ 16 AMBER    Zlatna Plima               peak   -6.0 dBFS 
+ 17 AMBER    Smolasta Polja             peak   -6.0 dBFS 
+ 18 AMBER    Sumrakna Orgulja           peak   -6.0 dBFS 
+ 19 AMBER    Bakarna Peca               peak   -6.0 dBFS 
+ 20 AMBER    Ilovaca Dolina             peak   -6.0 dBFS 
+ 21 AMBER    Topla Krosnja              peak   -7.0 dBFS 
+ 22 AMBER    Jantarna Kosnica           peak   -6.0 dBFS 
+ 23 AMBER    Medena Lampa               peak   -6.0 dBFS 
+ 24 AMBER    Lampaska Vatra             peak   -6.0 dBFS 
+ 25 AMBER    Hrastova Struna            peak   -6.0 dBFS 
+ 26 AMBER    Zlatna Zora                peak   -6.0 dBFS 
+ 27 AMBER    Smolasta Plima             peak   -6.0 dBFS 
+ 28 AMBER    Sumrakna Polja             peak   -6.0 dBFS 
+ 29 AMBER    Bakarna Orgulja            peak   -6.0 dBFS 
+ 30 AMBER    Ilovaca Peca               peak   -6.0 dBFS 
+ 31 AMBER    Topla Svila                peak   -6.0 dBFS 
+ 32 AMBER    Jantarna Krosnja           peak   -6.0 dBFS 
+ 33 AMBER    Medena Kosnica             peak   -6.0 dBFS 
+ 34 AMBER    Lampaska Lampa             peak   -6.0 dBFS 
+ 35 AMBER    Hrastova Vatra             peak   -6.0 dBFS 
+ 36 AMBER    Zlatna Struna              peak   -6.0 dBFS 
+ 37 AMBER    Smolasta Zora              peak   -6.0 dBFS 
+ 38 AMBER    Sumrakna Plima             peak   -6.0 dBFS 
+ 39 AMBER    Bakarna Polja              peak   -6.0 dBFS 
+ 40 AMBER    Ilovaca Orgulja            peak   -6.0 dBFS 
+ 41 AMBER    Topla Rijeka               peak   -6.0 dBFS 
+ 42 AMBER    Jantarna Svila             peak   -6.0 dBFS 
+ 43 AMBER    Medena Krosnja             peak   -6.0 dBFS 
+ 44 AMBER    Lampaska Kosnica           peak   -6.3 dBFS 
+ 45 AMBER    Hrastova Lampa             peak   -6.0 dBFS 
+ 46 AMBER    Zlatna Vatra               peak   -6.0 dBFS 
+ 47 AMBER    Smolasta Struna            peak   -6.0 dBFS 
+ 48 AMBER    Sumrakna Zora              peak   -6.0 dBFS 
+ 49 AMBER    Bakarna Plima              peak   -6.0 dBFS 
+ 50 AMBER    Ilovaca Polja              peak   -6.0 dBFS 
+ 51 AMBER    Topla Dolina               peak   -6.0 dBFS 
+ 52 AMBER    Jantarna Rijeka            peak   -6.0 dBFS 
+ 53 AMBER    Medena Svila               peak   -6.0 dBFS 
+ 54 AMBER    Lampaska Krosnja           peak   -6.0 dBFS 
+ 55 AMBER    Hrastova Kosnica           peak   -6.0 dBFS 
+ 56 AMBER    Zlatna Lampa               peak   -6.0 dBFS 
+ 57 AMBER    Smolasta Vatra             peak   -6.0 dBFS 
+ 58 AMBER    Sumrakna Struna            peak   -6.0 dBFS 
+ 59 AMBER    Bakarna Zora               peak   -6.0 dBFS 
+ 60 AMBER    Ilovaca Plima              peak   -6.0 dBFS 
+ 61 COBALT   Duboki Bunar               peak   -6.0 dBFS 
+ 62 COBALT   Tamni Ponor                peak   -6.0 dBFS 
+ 63 COBALT   Ponocni Rov                peak   -6.0 dBFS 
+ 64 COBALT   Hladni Signal              peak   -6.8 dBFS 
+ 65 COBALT   Olovni Tunel               peak   -6.0 dBFS 
+ 66 COBALT   Nijemi Sjenka              peak   -6.0 dBFS 
+ 67 COBALT   Daleki Horizont            peak   -6.1 dBFS 
+ 68 COBALT   Okeanski Zvonik            peak   -8.0 dBFS 
+ 69 COBALT   Zimski Grad                peak   -6.9 dBFS 
+ 70 COBALT   Sumorni Hangar             peak   -6.0 dBFS 
+ 71 COBALT   Duboki Svod                peak   -6.0 dBFS 
+ 72 COBALT   Tamni Bunar                peak   -6.4 dBFS 
+ 73 COBALT   Ponocni Ponor              peak   -6.0 dBFS 
+ 74 COBALT   Hladni Rov                 peak   -6.3 dBFS 
+ 75 COBALT   Olovni Signal              peak   -8.2 dBFS 
+ 76 COBALT   Nijemi Tunel               peak   -6.0 dBFS 
+ 77 COBALT   Daleki Sjenka              peak   -6.6 dBFS 
+ 78 COBALT   Okeanski Horizont          peak   -7.2 dBFS 
+ 79 COBALT   Zimski Zvonik              peak   -6.0 dBFS 
+ 80 COBALT   Sumorni Grad               peak   -6.1 dBFS 
+ 81 COBALT   Duboki Led                 peak   -6.0 dBFS 
+ 82 COBALT   Tamni Svod                 peak   -6.0 dBFS 
+ 83 COBALT   Ponocni Bunar              peak   -6.0 dBFS 
+ 84 COBALT   Hladni Ponor               peak   -6.8 dBFS 
+ 85 COBALT   Olovni Rov                 peak   -6.3 dBFS 
+ 86 COBALT   Nijemi Signal              peak   -7.5 dBFS 
+ 87 COBALT   Daleki Tunel               peak   -8.4 dBFS 
+ 88 COBALT   Okeanski Sjenka            peak   -6.0 dBFS 
+ 89 COBALT   Zimski Horizont            peak   -9.0 dBFS 
+ 90 COBALT   Sumorni Zvonik             peak   -9.1 dBFS 
+ 91 COBALT   Duboki Okean               peak   -9.0 dBFS 
+ 92 COBALT   Tamni Led                  peak   -7.7 dBFS 
+ 93 COBALT   Ponocni Svod               peak   -8.6 dBFS 
+ 94 COBALT   Hladni Bunar               peak  -12.5 dBFS 
+ 95 COBALT   Olovni Ponor               peak   -7.2 dBFS 
+ 96 COBALT   Nijemi Rov                 peak   -9.0 dBFS 
+ 97 COBALT   Daleki Signal              peak   -7.6 dBFS 
+ 98 COBALT   Okeanski Tunel             peak   -8.1 dBFS 
+ 99 COBALT   Zimski Sjenka              peak   -6.0 dBFS 
+100 COBALT   Sumorni Horizont           peak  -13.2 dBFS 
+101 COBALT   Duboki Hangar              peak  -10.3 dBFS 
+102 COBALT   Tamni Okean                peak   -6.0 dBFS 
+103 COBALT   Ponocni Led                peak   -6.0 dBFS 
+104 COBALT   Hladni Svod                peak   -6.0 dBFS 
+105 COBALT   Olovni Bunar               peak   -6.0 dBFS 
+106 COBALT   Nijemi Ponor               peak   -6.0 dBFS 
+107 COBALT   Daleki Rov                 peak   -6.9 dBFS 
+108 COBALT   Okeanski Signal            peak   -6.0 dBFS 
+109 COBALT   Zimski Tunel               peak   -6.0 dBFS 
+110 COBALT   Sumorni Sjenka             peak   -6.0 dBFS 
+111 COBALT   Duboki Grad                peak  -10.8 dBFS 
+112 COBALT   Tamni Hangar               peak   -6.0 dBFS 
+113 COBALT   Ponocni Okean              peak   -6.0 dBFS 
+114 COBALT   Hladni Led                 peak   -6.4 dBFS 
+115 COBALT   Olovni Svod                peak   -6.0 dBFS 
+116 COBALT   Nijemi Bunar               peak   -6.0 dBFS 
+117 COBALT   Daleki Ponor               peak   -6.0 dBFS 
+118 COBALT   Okeanski Rov               peak   -6.0 dBFS 
+119 COBALT   Zimski Signal              peak   -6.0 dBFS 
+120 COBALT   Sumorni Tunel              peak   -6.0 dBFS 
+121 JADE     Mahovinasti Dah            peak   -6.0 dBFS 
+122 JADE     Zivi Korijen               peak   -8.9 dBFS 
+123 JADE     Mokri Insekt               peak   -6.0 dBFS 
+124 JADE     Kameni Pukotina            peak   -6.0 dBFS 
+125 JADE     Sumski Potok               peak   -6.0 dBFS 
+126 JADE     Travnati Krilo             peak   -6.0 dBFS 
+127 JADE     Pjeskoviti Kamencic        peak   -6.0 dBFS 
+128 JADE     Korijenski Ljuska          peak   -6.0 dBFS 
+129 JADE     Liscani Glas               peak   -6.0 dBFS 
+130 JADE     Vodeni Zrno                peak   -6.0 dBFS 
+131 JADE     Mahovinasti Spora          peak   -8.0 dBFS 
+132 JADE     Zivi Dah                   peak   -6.0 dBFS 
+133 JADE     Mokri Korijen              peak   -7.4 dBFS 
+134 JADE     Kameni Insekt              peak   -6.2 dBFS 
+135 JADE     Sumski Pukotina            peak   -7.9 dBFS 
+136 JADE     Travnati Potok             peak   -6.0 dBFS 
+137 JADE     Pjeskoviti Krilo           peak   -7.9 dBFS 
+138 JADE     Korijenski Kamencic        peak   -6.4 dBFS 
+139 JADE     Liscani Ljuska             peak   -6.9 dBFS 
+140 JADE     Vodeni Glas                peak   -7.1 dBFS 
+141 JADE     Mahovinasti Puz            peak   -6.0 dBFS 
+142 JADE     Zivi Spora                 peak   -6.0 dBFS 
+143 JADE     Mokri Dah                  peak   -6.0 dBFS 
+144 JADE     Kameni Korijen             peak   -6.0 dBFS 
+145 JADE     Sumski Insekt              peak   -6.0 dBFS 
+146 JADE     Travnati Pukotina          peak   -6.0 dBFS 
+147 JADE     Pjeskoviti Potok           peak   -6.0 dBFS 
+148 JADE     Korijenski Krilo           peak   -6.0 dBFS 
+149 JADE     Liscani Kamencic           peak   -6.0 dBFS 
+150 JADE     Vodeni Ljuska              peak   -6.0 dBFS 
+151 JADE     Mahovinasti Organizam      peak   -6.0 dBFS 
+152 JADE     Zivi Puz                   peak   -6.0 dBFS 
+153 JADE     Mokri Spora                peak   -6.0 dBFS 
+154 JADE     Kameni Dah                 peak   -6.6 dBFS 
+155 JADE     Sumski Korijen             peak   -7.0 dBFS 
+156 JADE     Travnati Insekt            peak   -7.3 dBFS 
+157 JADE     Pjeskoviti Pukotina        peak   -6.0 dBFS 
+158 JADE     Korijenski Potok           peak   -6.0 dBFS 
+159 JADE     Liscani Krilo              peak   -6.0 dBFS 
+160 JADE     Vodeni Kamencic            peak   -6.0 dBFS 
+161 JADE     Mahovinasti Zrno           peak   -6.0 dBFS 
+162 JADE     Zivi Organizam             peak   -6.0 dBFS 
+163 JADE     Mokri Puz                  peak   -6.0 dBFS 
+164 JADE     Kameni Spora               peak   -6.0 dBFS 
+165 JADE     Sumski Dah                 peak   -6.0 dBFS 
+166 JADE     Travnati Korijen           peak   -6.0 dBFS 
+167 JADE     Pjeskoviti Insekt          peak   -6.0 dBFS 
+168 JADE     Korijenski Pukotina        peak   -6.0 dBFS 
+169 JADE     Liscani Potok              peak   -6.0 dBFS 
+170 JADE     Vodeni Krilo               peak   -6.0 dBFS 
+171 JADE     Mahovinasti Glas           peak  -10.9 dBFS 
+172 JADE     Zivi Zrno                  peak   -6.0 dBFS 
+173 JADE     Mokri Organizam            peak   -6.0 dBFS 
+174 JADE     Kameni Puz                 peak   -6.9 dBFS 
+175 JADE     Sumski Spora               peak   -6.0 dBFS 
+176 JADE     Travnati Dah               peak  -15.3 dBFS 
+177 JADE     Pjeskoviti Korijen         peak   -6.3 dBFS 
+178 JADE     Korijenski Insekt          peak   -6.0 dBFS 
+179 JADE     Liscani Pukotina           peak   -8.3 dBFS 
+180 JADE     Vodeni Potok               peak   -6.0 dBFS 
+181 VIOLET   Eterski Oreol              peak   -9.4 dBFS 
+182 VIOLET   Prozirni Halo              peak  -11.7 dBFS 
+183 VIOLET   Lebdeci Prizma             peak   -6.2 dBFS 
+184 VIOLET   Spektralni Zvjezdan        peak  -13.7 dBFS 
+185 VIOLET   Svjetlosni Eho             peak   -6.6 dBFS 
+186 VIOLET   Bestezinski Prah           peak   -6.0 dBFS 
+187 VIOLET   Staklasti Ogledalo         peak   -6.0 dBFS 
+188 VIOLET   Mjesecev Hor               peak   -6.0 dBFS 
+189 VIOLET   Daleki Svemir              peak   -6.0 dBFS 
+190 VIOLET   Kristalni Sjaj             peak   -6.0 dBFS 
+191 VIOLET   Eterski Talas              peak   -6.0 dBFS 
+192 VIOLET   Prozirni Oreol             peak   -6.0 dBFS 
+193 VIOLET   Lebdeci Halo               peak   -8.4 dBFS 
+194 VIOLET   Spektralni Prizma          peak   -6.0 dBFS 
+195 VIOLET   Svjetlosni Zvjezdan        peak   -9.6 dBFS 
+196 VIOLET   Bestezinski Eho            peak   -6.0 dBFS 
+197 VIOLET   Staklasti Prah             peak   -6.8 dBFS 
+198 VIOLET   Mjesecev Ogledalo          peak   -9.6 dBFS 
+199 VIOLET   Daleki Hor                 peak   -6.0 dBFS 
+200 VIOLET   Kristalni Svemir           peak   -6.8 dBFS 
+201 VIOLET   Eterski Lebdenje           peak   -7.2 dBFS 
+202 VIOLET   Prozirni Talas             peak   -8.5 dBFS 
+203 VIOLET   Lebdeci Oreol              peak   -6.0 dBFS 
+204 VIOLET   Spektralni Halo            peak   -6.0 dBFS 
+205 VIOLET   Svjetlosni Prizma          peak   -6.0 dBFS 
+206 VIOLET   Bestezinski Zvjezdan       peak   -6.9 dBFS 
+207 VIOLET   Staklasti Eho              peak   -8.1 dBFS 
+208 VIOLET   Mjesecev Prah              peak   -7.8 dBFS 
+209 VIOLET   Daleki Ogledalo            peak   -6.0 dBFS 
+210 VIOLET   Kristalni Hor              peak   -6.0 dBFS 
+211 VIOLET   Eterski Mozaik             peak   -6.7 dBFS 
+212 VIOLET   Prozirni Lebdenje          peak   -6.0 dBFS 
+213 VIOLET   Lebdeci Talas              peak   -6.0 dBFS 
+214 VIOLET   Spektralni Oreol           peak   -7.0 dBFS 
+215 VIOLET   Svjetlosni Halo            peak   -6.0 dBFS 
+216 VIOLET   Bestezinski Prizma         peak   -6.2 dBFS 
+217 VIOLET   Staklasti Zvjezdan         peak   -6.0 dBFS 
+218 VIOLET   Mjesecev Eho               peak   -6.0 dBFS 
+219 VIOLET   Daleki Prah                peak   -6.0 dBFS 
+220 VIOLET   Kristalni Ogledalo         peak   -6.2 dBFS 
+221 VIOLET   Eterski Sjaj               peak   -8.5 dBFS 
+222 VIOLET   Prozirni Mozaik            peak   -8.8 dBFS 
+223 VIOLET   Lebdeci Lebdenje           peak   -8.6 dBFS 
+224 VIOLET   Spektralni Talas           peak   -9.0 dBFS 
+225 VIOLET   Svjetlosni Oreol           peak   -6.0 dBFS 
+226 VIOLET   Bestezinski Halo           peak   -6.0 dBFS 
+227 VIOLET   Staklasti Prizma           peak   -6.0 dBFS 
+228 VIOLET   Mjesecev Zvjezdan          peak   -8.6 dBFS 
+229 VIOLET   Daleki Eho                 peak   -6.0 dBFS 
+230 VIOLET   Kristalni Prah             peak  -10.8 dBFS 
+231 VIOLET   Eterski Svemir             peak   -6.0 dBFS 
+232 VIOLET   Prozirni Sjaj              peak   -6.0 dBFS 
+233 VIOLET   Lebdeci Mozaik             peak   -6.0 dBFS 
+234 VIOLET   Spektralni Lebdenje        peak   -6.0 dBFS 
+235 VIOLET   Svjetlosni Talas           peak   -6.0 dBFS 
+236 VIOLET   Bestezinski Oreol          peak   -6.0 dBFS 
+237 VIOLET   Staklasti Halo             peak   -6.0 dBFS 
+238 VIOLET   Mjesecev Prizma            peak   -6.0 dBFS 
+239 VIOLET   Daleki Zvjezdan            peak   -6.0 dBFS 
+240 VIOLET   Kristalni Eho              peak   -6.0 dBFS 
+241 CRIMSON  Zarjali Motor              peak   -6.0 dBFS 
+242 CRIMSON  Pokvareni Kabl             peak   -6.0 dBFS 
+243 CRIMSON  Celicni Valjak             peak   -6.0 dBFS 
+244 CRIMSON  Fabricki Kotao             peak   -6.0 dBFS 
+245 CRIMSON  Rdjavi Strujni             peak   -6.0 dBFS 
+246 CRIMSON  Bijesni Lanac              peak   -6.0 dBFS 
+247 CRIMSON  Iskrivljeni Cekic          peak   -6.0 dBFS 
+248 CRIMSON  Elektricni Ventil          peak   -6.0 dBFS 
+249 CRIMSON  Gvozdeni Presa             peak   -6.0 dBFS 
+250 CRIMSON  Usijani Bager              peak   -6.0 dBFS 
+251 CRIMSON  Zarjali Zupcanik           peak   -6.0 dBFS 
+252 CRIMSON  Pokvareni Motor            peak   -6.0 dBFS 
+253 CRIMSON  Celicni Kabl               peak   -6.0 dBFS 
+254 CRIMSON  Fabricki Valjak            peak   -6.0 dBFS 
+255 CRIMSON  Rdjavi Kotao               peak   -6.0 dBFS 
+256 CRIMSON  Bijesni Strujni            peak   -6.0 dBFS 
+257 CRIMSON  Iskrivljeni Lanac          peak   -6.0 dBFS 
+258 CRIMSON  Elektricni Cekic           peak   -6.0 dBFS 
+259 CRIMSON  Gvozdeni Ventil            peak   -6.0 dBFS 
+260 CRIMSON  Usijani Presa              peak   -6.0 dBFS 
+261 CRIMSON  Zarjali Pila               peak   -6.0 dBFS 
+262 CRIMSON  Pokvareni Zupcanik         peak   -6.0 dBFS 
+263 CRIMSON  Celicni Motor              peak   -6.0 dBFS 
+264 CRIMSON  Fabricki Kabl              peak   -6.0 dBFS 
+265 CRIMSON  Rdjavi Valjak              peak   -6.0 dBFS 
+266 CRIMSON  Bijesni Kotao              peak   -6.0 dBFS 
+267 CRIMSON  Iskrivljeni Strujni        peak   -6.0 dBFS 
+268 CRIMSON  Elektricni Lanac           peak   -6.0 dBFS 
+269 CRIMSON  Gvozdeni Cekic             peak   -6.0 dBFS 
+270 CRIMSON  Usijani Ventil             peak   -6.0 dBFS 
+271 CRIMSON  Zarjali Klip               peak   -6.0 dBFS 
+272 CRIMSON  Pokvareni Pila             peak   -6.0 dBFS 
+273 CRIMSON  Celicni Zupcanik           peak   -6.0 dBFS 
+274 CRIMSON  Fabricki Motor             peak   -6.0 dBFS 
+275 CRIMSON  Rdjavi Kabl                peak   -6.0 dBFS 
+276 CRIMSON  Bijesni Valjak             peak   -6.0 dBFS 
+277 CRIMSON  Iskrivljeni Kotao          peak   -6.0 dBFS 
+278 CRIMSON  Elektricni Strujni         peak   -6.0 dBFS 
+279 CRIMSON  Gvozdeni Lanac             peak   -6.0 dBFS 
+280 CRIMSON  Usijani Cekic              peak   -6.0 dBFS 
+281 CRIMSON  Zarjali Bager              peak   -6.0 dBFS 
+282 CRIMSON  Pokvareni Klip             peak   -6.0 dBFS 
+283 CRIMSON  Celicni Pila               peak   -6.0 dBFS 
+284 CRIMSON  Fabricki Zupcanik          peak   -6.0 dBFS 
+285 CRIMSON  Rdjavi Motor               peak   -6.0 dBFS 
+286 CRIMSON  Bijesni Kabl               peak   -6.0 dBFS 
+287 CRIMSON  Iskrivljeni Valjak         peak   -6.0 dBFS 
+288 CRIMSON  Elektricni Kotao           peak   -6.0 dBFS 
+289 CRIMSON  Gvozdeni Strujni           peak   -6.0 dBFS 
+290 CRIMSON  Usijani Lanac              peak   -6.0 dBFS 
+291 CRIMSON  Zarjali Presa              peak   -6.0 dBFS 
+292 CRIMSON  Pokvareni Bager            peak   -6.0 dBFS 
+293 CRIMSON  Celicni Klip               peak   -6.0 dBFS 
+294 CRIMSON  Fabricki Pila              peak   -6.0 dBFS 
+295 CRIMSON  Rdjavi Zupcanik            peak   -6.0 dBFS 
+296 CRIMSON  Bijesni Motor              peak   -6.0 dBFS 
+297 CRIMSON  Iskrivljeni Kabl           peak   -6.0 dBFS 
+298 CRIMSON  Elektricni Valjak          peak   -6.0 dBFS 
+299 CRIMSON  Gvozdeni Kotao             peak   -6.0 dBFS 
+300 CRIMSON  Usijani Strujni            peak   -6.0 dBFS 
+
+levels: chord peak from -15.3 to -6.0 dBFS; 0 presets >= 0 dBFS, 0 below -26 dBFS, 0 with NaN/Inf
+distinctness: nearest-neighbour fingerprint distance median 0.227, 10th percentile 0.108, minimum 0.052 (Topla Rijeka / Lampaska Kosnica)
+near-duplicates (distance < 0.05): 0
+preset exit 0

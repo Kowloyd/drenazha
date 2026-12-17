@@ -1,0 +1,125 @@
+DRENAZHA parameter -> sound test
+id           name                       value A        value B        result
+o1_wave      OSC 1 Talas                3              4              PASS  diff 1.2615
+o1_oct       OSC 1 Oktava               0              1              PASS  diff 0.9434
+o1_semi      OSC 1 Polutoni             0              1              PASS  diff 0.9999
+o1_fine      OSC 1 Fino                 0              70             PASS  diff 0.9820
+o2_wave      OSC 2 Talas                1              2              PASS  diff 0.3174
+o2_oct       OSC 2 Oktava               1              2              PASS  diff 0.6447
+o2_semi      OSC 2 Polutoni             0              1              PASS  diff 0.6377
+o2_fine      OSC 2 Fino                 7              -70            PASS  diff 0.5684
+o3_wave      OSC 3 Talas                4              5              PASS  diff 0.4826
+o3_oct       OSC 3 Oktava               0              1              PASS  diff 0.8404
+o3_semi      OSC 3 Polutoni             0              1              PASS  diff 0.8516
+o3_fine      OSC 3 Fino                 -5             70             PASS  diff 0.7866
+o3_lfo       OSC 3 Mod                  0              1              PASS  diff 0.5987
+o3_lforate   OSC 3 LFO brzina           0.3            17             PASS  diff 1.4203
+nz_src       Noise izvor                2              3              PASS  diff 0.7804
+nz_a         Noise A                    0.5            0.85           PASS  diff 0.3086
+nz_b         Noise B                    0.5            0.85           PASS  diff 0.5672
+nz_c         Noise C                    0.3            0.85           PASS  diff 0.8777
+nz_sync      Noise sync                 1              0              PASS  diff 0.6880
+nz_bpm       Noise BPM                  120            210            PASS  diff 0.7125
+nz_div       Noise podjela              7              8              PASS  diff 0.6133
+sm_src       Sample izvor               0              1              PASS  diff 0.8117
+sm_root      Sample osnovna nota        60             48             PASS  diff 1.4564
+sm_start     Sample start               0.1            0.85           PASS  diff 1.1556
+sm_loop      Sample petlja              0.6            0.167          PASS  diff 1.3906
+sm_xfade     Sample pretapanje          0.15           0.425          PASS  diff 0.0350
+sm_scan      Sample sken                0              0.85           PASS  diff 1.4576
+mx_o1        Mikser OSC 1               0.8            0.15           PASS  diff 0.6083
+mx_o2        Mikser OSC 2               0.6            0.15           PASS  diff 0.3881
+mx_o3        Mikser OSC 3               0.3            0.85           PASS  diff 0.5645
+mx_nz        Mikser NOISE               0              0.85           PASS  diff 0.7693
+mx_sm        Mikser SAMPLER             0.4            0.85           PASS  diff 0.5293
+mx_o1on      OSC 1 ukljucen             1              0              PASS  diff 0.7480
+mx_o2on      OSC 2 ukljucen             1              0              PASS  diff 0.4499
+mx_o3on      OSC 3 ukljucen             1              0              PASS  diff 0.5987
+mx_nzon      NOISE ukljucen             1              0              PASS  diff 0.8163
+mx_smon      SAMPLER ukljucen           1              0              PASS  diff 1.0000
+mod_mix      Mod izvor OSC3/Noise       0              0.85           PASS  diff 1.3800
+mod_osc      Mod -> visina              0              0.85           PASS  diff 1.2810
+mod_flt      Mod -> filter              0              0.85           PASS  diff 0.5375
+mod_whl      Mod tockic dubina          1              0              PASS  diff 1.3647
+gl_time      Glide vrijeme              0              4.25           PASS  diff 1.3465
+gl_range     Glide range                0              12             PASS  diff 0.7385
+gl_mode      Glide mod                  0              1              PASS  diff 1.5468
+f_type       Filter tip                 0              1              PASS  diff 0.4284
+f_cut        Filter cutoff              2500           1.7e+04        PASS  diff 0.3431
+f_res        Filter rezonanca           0.2            0.85           PASS  diff 0.6962
+f_env        Filter kontura             0.3            -0.7           PASS  diff 1.0803
+f_key        Filter tastatura           0.5            0.85           PASS  diff 0.3370
+f_drive      Filter drive               0.25           0.85           PASS  diff 0.4555
+f_a          Filter napad               0.5            8.5            PASS  diff 0.8017
+f_d          Filter opadanje            2              8.5            PASS  diff 0.3586
+f_s          Filter zadrzavanje         0.5            0.85           PASS  diff 0.3722
+f_r          Filter pustanje            3              12.75          PASS  diff 0.3500
+a_a          Napad                      1.5            12.75          PASS  diff 0.8331
+a_d          Opadanje                   2              8.5            PASS  diff 0.2346
+a_s          Zadrzavanje                0.85           0.15           PASS  diff 0.7681
+a_r          Pustanje                   5              17             PASS  diff 0.1571
+a_vel        Velocity                   0.4            0.85           PASS  diff 0.4980
+fg_on        Flazoleti                  1              0              PASS  diff 1.1333
+fg_scale     Flazoleti skala            0              1              PASS  diff 1.3688
+fg_thr       Flazoleti prag             0.2            0.765          PASS  diff 1.3855
+fg_sens      Flazoleti osjetljivost     0.7            0.15           PASS  diff 1.2509
+fg_max       Flazoleti najvisi          8              3              PASS  diff 1.2135
+fg_bow       Flazoleti dah              0.35           0.85           PASS  diff 0.1595
+fg_glide     Flazoleti prelaz           0              1              PASS  diff 0.1339
+mem_mix      Sjecanje                   0.3            0.85           PASS  diff 0.1677
+mem_dens     Sjecanje gustina           10             34.15          PASS  diff 0.2903
+mem_grain    Sjecanje zrno              0.35           1.28           PASS  diff 0.2629
+mem_freeze   Sjecanje zamrzni           0              1              PASS  nothing recorded while frozen
+tb_drive     Lampa                      0.45           0.85           PASS  diff 0.3498
+tb_heat      Toplina                    0.5            0.85           PASS  lamp temperature after 8 s: 0.016 vs 0.150
+rv_mix       Prostor                    0.3            0.85           PASS  diff 0.6644
+rv_size      Prostor velicina           0.6            0.15           PASS  diff 1.3705
+st_width     Sirina                     0.7            0.15           PASS  diff 0.4393
+ch_on        CHESTITKA! ukljucena       0              1              PASS  diff 0.6721
+ch_mode      CHESTITKA! mod             1              2              PASS  diff 1.0934
+ch_delay     CHESTITKA! delay           450            2125           PASS  diff 0.6679
+ch_sync      CHESTITKA! sync            0              1              PASS  diff 0.7579
+ch_div       CHESTITKA! podjela         8              9              PASS  diff 0.6900
+ch_grain     CHESTITKA! grain           100            425.8          PASS  diff 0.7009
+ch_dens      CHESTITKA! density         14             68.08          PASS  diff 0.9180
+ch_pitch     CHESTITKA! pitch           0              8.4            PASS  diff 0.9450
+ch_mod       CHESTITKA! mod dubina      0.5            0.85           PASS  diff 0.9064
+ch_quant     CHESTITKA! quantize        1              2              PASS  diff 0.9635
+ch_fb        CHESTITKA! feedback        0.35           0.85           PASS  diff 0.1727
+ch_tone      CHESTITKA! tone            2500           1.704e+04      PASS  diff 0.0554
+ch_fbtype    CHESTITKA! feedback tip    0              1              PASS  diff 0.4577
+ch_locut     CHESTITKA! lo cut          20             853            PASS  diff 0.7263
+ch_hicut     CHESTITKA! hi cut          2e+04          3850           PASS  diff 0.1681
+ch_blend     CHESTITKA! blend           0.35           0.85           PASS  diff 0.7195
+ch_spread    CHESTITKA! spread          0.5            0.85           PASS  diff 0.0892
+ch_stereo    CHESTITKA! stereo          1              0              PASS  diff 0.5645
+ch_freeze    CHESTITKA! freeze          0              1              PASS  diff 0.6679
+co_on        Chorus ukljucen            0              1              PASS  diff 0.5191
+co_rate      Chorus rate                0.45           6.805          PASS  diff 0.6997
+co_depth     Chorus depth               0.45           0.85           PASS  diff 0.6897
+co_mix       Chorus mix                 0.45           0.85           PASS  diff 0.5996
+co_fb        Chorus feedback            0.1            0.595          PASS  diff 0.2390
+co_width     Chorus width               0.8            0.15           PASS  diff 0.4999
+ar_on        Arp                        0              1              PASS  diff 0.9790
+ar_mode      Arp mod                    0              1              PASS  diff 1.1569
+ar_oct       Arp oktave                 1              2              PASS  diff 0.7573
+ar_sync      Arp tempo sync             1              0              PASS  diff 1.1854
+ar_div       Arp rate (sync)            9              10             PASS  diff 1.1864
+ar_rate      Arp rate (free)            6              25.58          PASS  diff 0.6882
+ar_gate      Arp gate                   0.5            0.8575         PASS  diff 0.4286
+hold         Hold                                                     PASS  held after key up, released when HOLD off
+bend_up      Pitch bend gore            2              3              PASS  diff 1.3201
+bend_dn      Pitch bend dolje           2              3              PASS  diff 1.3023
+mpe_on       MPE                        0              1              PASS  diff 1.3621
+mpe_bend     MPE bend opseg             48             12             PASS  diff 1.2504
+rb_mode      Ribbon mod                 1              2              PASS  diff 1.3493
+rb_pos       Ribbon                     0.5            0.85           PASS  diff 1.3493
+rb_range     Ribbon opseg               12             13             PASS  diff 1.4025
+tune         Tune                       0              70             PASS  diff 1.3475
+analog       Analog                     0.35           0.85           PASS  diff 1.2744
+patch_lvl    Patch nivo                 1              3.4            PASS  diff 0.7058
+master       Master                     1              1.7            PASS  diff 0.4117
+midi_ch      MIDI kanal                                               PASS  ch1 ignored, ch2 plays
+midi_out     MIDI izlaz                                               PASS  out msgs Off 0, Arp 7, Thru+Arp 8
+
+121 / 121 parameters change the sound or behaviour they control (0 failed)

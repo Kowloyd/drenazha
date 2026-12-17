@@ -1,0 +1,7 @@
+DRENAZHA demos (engine-rendered, 24-bit / 48 kHz)
+Demo 1 - pure synthesizer                         45.0 s  peak  -2.7 dBFS  rms -20.1 dBFS  L/R corr 0.18  gain +0.0 dB  finite
+Demo 2 - CHESTITKA! granular delay / pitch        57.0 s  peak  -4.4 dBFS  rms -22.9 dBFS  L/R corr 0.20  gain +1.9 dB  finite
+Demo 3 - chorus OFF (0-10 s) / ON (11-21 s)       23.0 s  peak  -1.2 dBFS  rms -17.2 dBFS  L/R corr 0.30  gain +0.0 dB  finite
+Demo 4 - experimental textures                    34.0 s  peak  -4.4 dBFS  rms -21.6 dBFS  L/R corr 0.39  gain +2.3 dB  finite
+Demo 5 - full master effects (CHESTITKA! + chorus)  44.0 s  peak  -4.3 dBFS  rms -20.0 dBFS  L/R corr 0.36  gain +0.0 dB  finite
+Demo 6 - arpeggiator UP, UP/DOWN, DOWN, RANDOM + HOLD  18.0 s  peak  -4.4 dBFS  rms -23.1 dBFS  L/R corr 0.76  gain +1.9 dB  finite
