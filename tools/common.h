@@ -65,7 +65,7 @@ inline std::vector<double> fingerprint (const std::vector<float>& x, double sr)
     std::vector<double> lowE;
     for (double e : edges)
     {
-        const double a = 1.0 - std::exp (-2.0 * M_PI * e / sr);
+        const double a = 1.0 - std::exp (-2.0 * 3.14159265358979323846 * e / sr);
         double z = 0, s = 0; for (float v : x) { z += a * (v - z); s += z * z; }
         lowE.push_back (s);
     }

@@ -241,7 +241,7 @@ int main()
         { // user sample hand-over
             Rig r; r.prep(); r.clean(); r.e.params[MX_O1ON] = 0; r.e.params[MX_SMON] = 1; r.e.params[MX_SM] = 1; r.e.params[SM_SRC] = 4;
             auto* s = new SampleData(); s->sampleRate = 44100; s->data.resize (44100 * 2);
-            for (size_t i = 0; i < s->data.size(); ++i) s->data[i] = 0.4f * (float) std::sin (2 * M_PI * 440.0 * i / 44100.0);
+            for (size_t i = 0; i < s->data.size(); ++i) s->data[i] = 0.4f * (float) std::sin (2 * 3.14159265358979323846 * 440.0 * i / 44100.0);
             r.e.setUserSample (s); r.e.params[SM_ROOT] = 69;
             r.msg (0, 0x90, 69, 100); r.run (1.0, true);
             const double f = r.freqOfRecording (r.recL.size() / 2);
@@ -274,7 +274,7 @@ int main()
         double jump = 0;
         for (int t = 0; t < 10; ++t) { r.e.params[CO_ON] = (float) (t & 1); r.e.params[CH_ON] = (float) ((t >> 1) & 1); r.recL.clear(); r.run (0.1, true);
                                       for (size_t i = 1; i < r.recL.size(); ++i) jump = std::max (jump, (double) std::fabs (r.recL[i] - r.recL[i - 1])); }
-        const double sineSlope = 2 * M_PI * 220.0 / 48000.0 * 0.32;
+        const double sineSlope = 2 * 3.14159265358979323846 * 220.0 / 48000.0 * 0.32;
         check (jump < sineSlope * 2.5, "Master FX on/off without clicks", "max step " + f2 (jump) + " (sine slope " + f2 (sineSlope) + ")");
     }
     { // sample rates and block sizes
