@@ -175,7 +175,9 @@ private:
         const int N = (int) comb.size();
         float rp = (float) cw - combDelay;
         while (rp < 0) rp += N;
-        int i0 = (int) rp; float fr = rp - i0; int i1 = (i0 + 1) % N;
+        int i0 = (int) rp; float fr = rp - i0;
+        if (i0 >= N) i0 -= N;                  // float rounding can land exactly on N
+        int i1 = (i0 + 1) % N;
         float d = comb[i0] + fr * (comb[i1] - comb[i0]);
         combDamp += combDampA * (d - combDamp);
         float in = fastTanh (x * (0.5f + drive)) ;

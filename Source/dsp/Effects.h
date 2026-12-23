@@ -137,8 +137,11 @@ private:
     inline float read (int i, float d) const
     {
         const int N = maxLen[i];
-        float rp = (float) w[i] - d; while (rp < 0) rp += (float) N;
-        const int i0 = (int) rp; const float f = rp - (float) i0; const int i1 = (i0 + 1) % N;
+        d = std::clamp (d, 1.0f, (float) (N - 2));
+        float rp = (float) w[i] - d; if (rp < 0) rp += (float) N;
+        int i0 = (int) rp; const float f = rp - (float) i0;
+        if (i0 >= N) i0 -= N;                  // float rounding can land exactly on N
+        const int i1 = (i0 + 1) % N;
         return line[i][(size_t) i0] + f * (line[i][(size_t) i1] - line[i][(size_t) i0]);
     }
     inline float allpass (int a, float x)
@@ -222,8 +225,11 @@ private:
 
     inline float read (const std::vector<float>& b, float d) const
     {
-        float rp = (float) w - d; while (rp < 0) rp += (float) size;
-        const int i1 = (int) rp; const float t = rp - (float) i1;
+        d = std::clamp (d, 2.0f, (float) (size - 4));
+        float rp = (float) w - d; if (rp < 0) rp += (float) size;
+        int i1 = (int) rp; const float t = rp - (float) i1;
+        if (i1 >= size) i1 -= size;            // float rounding can land exactly on size
+        if (i1 < 0) i1 += size;
         const int i0 = (i1 - 1 + size) % size, i2 = (i1 + 1) % size, i3 = (i1 + 2) % size;
         const float y0 = b[(size_t) i0], y1 = b[(size_t) i1], y2 = b[(size_t) i2], y3 = b[(size_t) i3];
         // 4-point Hermite
