@@ -39,7 +39,7 @@ jobs:
           case "${{ runner.os }}" in
             Windows) URL=pluginval_Windows.zip; BIN=./pluginval.exe; PLUG="build/DRENAZHA_artefacts/Release/VST3/DRENAZHA.vst3";;
             macOS)   URL=pluginval_macOS.zip;   BIN=./pluginval.app/Contents/MacOS/pluginval; PLUG="build/DRENAZHA_artefacts/Release/VST3/DRENAZHA.vst3";;
-            Linux)   URL=pluginval_Linux.zip;   BIN="xvfb-run -a gdb -q -batch -return-child-result -ex run -ex bt -ex \"thread apply all bt 8\" --args ./pluginval"; PLUG="build/DRENAZHA_artefacts/Release/VST3/DRENAZHA.vst3";;
+            Linux)   URL=pluginval_Linux.zip;   BIN="xvfb-run -a gdb -q -batch -return-child-result -ex run -ex bt --args ./pluginval"; PLUG="build/DRENAZHA_artefacts/Release/VST3/DRENAZHA.vst3";;
           esac
           curl -sL -o pv.zip "https://github.com/Tracktion/pluginval/releases/latest/download/$URL"
           if command -v unzip >/dev/null; then unzip -q pv.zip; else 7z x -y pv.zip >/dev/null; fi   # Windows runner has no unzip
