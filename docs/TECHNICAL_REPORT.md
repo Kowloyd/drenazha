@@ -1,6 +1,6 @@
 # DRENAZHA – DRON OSMOGLASNIK · tehnički izvještaj
 
-Verzija 1.0.0 · fiftyONE³ · stanje na dan 16. 12. 2026.
+Verzija 1.0.0 · fiftyONE³ · stanje na dan 23. 12. 2026.
 
 **Oznake statusa** (koriste se dosljedno):
 - ✅ = implementirano **i** provjereno automatskim testom u ovom okruženju (Linux x86-64, JUCE 8.0.4, GCC).
@@ -21,7 +21,11 @@ U ovom izvještaju se ništa ne predstavlja kao testirano ako nije zaista pokren
 | Parametri bez kontrole na GUI-ju | ✅ 0 |
 | GUI zoom 50 / 75 / 100 / 125 / 150 % (veličina + hit-test) | ✅ 121 / 121 na svakom zoom-u |
 | VST3 hostovan kao u DAW-u (`tools/validator`) | ✅ 165 / 165, dva uzastopna pokretanja |
-| Demo snimci (6 × 24-bit / 48 kHz, bez clippinga) | ✅ |
+| Fuzz test parametara (900 nasumičnih kombinacija svih 121 parametara, AddressSanitizer + UBSan) | ✅ 0 grešaka |
+| GitHub CI – Windows (MSVC 2022): build, testovi, pluginval strictness 10 | ✅ |
+| GitHub CI – Linux (Ubuntu 22.04): build, testovi, pluginval strictness 10 | ✅ (vidi §8 za jedan pad pri zatvaranju) |
+| GitHub CI – macOS 15 Universal: build, testovi, pluginval, auval | ⛔ GitHub nije dodijelio Mac runner (kapacitet); posao je otkazan prije starta |
+| Demo snimci (13 × 24-bit / 48 kHz, bez clippinga) | ✅ |
 | macOS / AU / Logic, Windows, AAX | 🟡 / ⛔ – vidi §9 |
 
 ## 2. Arhitektura
@@ -143,6 +147,11 @@ Apple M-serija bi trebalo da bude slično ili bolje, ali to ovdje nije izmjereno
 - **SJEĆANJE posle sviranja**: memorija je nastavljala da svira zrna i kad se ništa ne svira. Sada se izgubi za oko 4–5 s (−40 dB), osim kad je uključen ZAMRZNI.
 - **Bypass**: plugin pušta sve note i tiho pušta repove da odzvone, pa izlazak iz bypass-a počinje čisto.
 - **Nivoi preseta**: 24 preseta su se sa 8 glasova na velocity 127 približavala ili prelazila 0 dBFS. Spušteni su da ostane bar 1 dB rezerve.
+- **Pad pri nasumičnim parametrima (pronašao pluginval na Linux CI-ju)**:
+  - chorus, reverb i češalj filter su pri rijetkim kombinacijama parametara čitali jedan uzorak van bafera, jer zaokruživanje float vrijednosti može dati indeks tačno jednak dužini bafera;
+  - ispravljeno: indeks se vraća u opseg i kašnjenje se ograničava;
+  - provjereno fuzz testom sa AddressSanitizer-om (`tools/fuzz_test.cpp`, 900 kombinacija, 0 grešaka), zatim pluginval na Linuxu i Windowsu.
+- **Pad pri zatvaranju pluginval-a (Linux, jednom)**: posle poruke SUCCESS, pluginval se jednom srušio pri izlasku. U naredna tri CI pokretanja i u 3 pokretanja lokalnog VST3 hosta nije se ponovio. Uzrok nije utvrđen. CI sada u tom slučaju ispisuje backtrace iz core dump-a (`tools/ci/pluginval_linux.sh`).
 - **GUI**:
   - UTF-8 natpis „·" u nazivima sekcija se prikazivao pogrešno; ispravljeno;
   - oba RATE dugmeta arpeđatora su bila vidljiva do prvog osvježavanja; ispravljeno;
@@ -154,11 +163,11 @@ Apple M-serija bi trebalo da bude slično ili bolje, ali to ovdje nije izmjereno
 |---|---|---|
 | VST3 na Linuxu, JUCE host (`tools/validator`) | ✅ | Skeniranje, instanciranje, layout, 3 sample rate-a × 4 bloka, 300 programa, MIDI izlaz, automatizacija, tekst ↔ vrijednost, čuvanje i vraćanje stanja, duple instance, bypass, reset, editor na 5 zoom nivoa |
 | Standalone na Linuxu (virtuelni ekran) | ✅ | Pokrenut, GUI testovi prolaze |
-| pluginval (strictness 10) | 🟡 | Ugrađen u CI (`.github/workflows/build.yml`), nije pokrenut ovdje jer nema mreže za preuzimanje |
-| macOS Apple Silicon / Universal, VST3 + AU | 🟡 | CMake i CI (macOS 15 runner, `auval -strict`, `lipo`) su spremni. Ovdje nije kompajlirano jer nema macOS-a |
+| pluginval (strictness 10) | ✅ Windows, Linux | Pokrenut u GitHub CI-ju. Na macOS-u nije pokrenut |
+| macOS Apple Silicon / Universal, VST3 + AU | 🟡 | CMake i CI (macOS 15 runner, `auval -strict`, `lipo`) su spremni. Još nije kompajlirano: ovdje nema macOS-a, a GitHub nije dodijelio Mac runner |
 | Logic Pro (AU) | ⛔ | Ovdje nema macOS-a ni Logic-a. Treba pokrenuti `auval -strict -v aumu Drnz FiO3` na Mac-u |
 | Ableton Live, Cubase, Reaper, Bitwig, Studio One, FL Studio | 🟡 | Nije testirano ni u jednom komercijalnom DAW-u |
-| Windows VST3 | 🟡 | CI je spreman (MSVC 2022), nije kompajlirano ovdje |
+| Windows VST3 + Standalone | ✅ build i automatski testovi | Kompajlirano u GitHub CI-ju (MSVC 2022, x64). Prošli su ctest (engine, parametri, preseti) i pluginval strictness 10. U Windows DAW-u nije testirano 🟡 |
 | AAX / Pro Tools | ⛔ | Treba Avid AAX SDK i PACE potpisivanje (licencirano). CMake opcija postoji |
 | Potpisivanje i notarizacija (macOS) | ⛔ | Treba Apple Developer nalog |
 

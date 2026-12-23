@@ -26,6 +26,15 @@ drenazha/
 └─ .github/workflows/build.yml CI: Windows, macOS Universal (Apple Silicon runner), Linux
 ```
 
+## Preuzimanje gotovih verzija
+
+Gotove verzije su na stranici **Releases** ovog repozitorijuma (`DRENAZHA-windows-v….zip`, `DRENAZHA-linux-v….zip`, a kad GitHub dodijeli Mac runner i `DRENAZHA-macos-universal-v….zip`). Svaku pravi CI kad se na repozitorijum postavi tag `v*`.
+
+- **Windows**: `VST3/DRENAZHA.vst3` kopirati u `C:\Program Files\Common Files\VST3\`. `Standalone/DRENAZHA.exe` radi bez DAW-a. Verzija nije potpisana, pa Windows SmartScreen može da pita za potvrdu.
+- **Linux**: `VST3/DRENAZHA.vst3` kopirati u `~/.vst3/`.
+
+Demo snimci (MP3) su u `docs/demos/`, a njihov opis u [docs/DEMOS.md](docs/DEMOS.md).
+
 ## Build
 
 Potrebno: CMake ≥ 3.22, C++17 kompajler, internet pri prvom konfigurisanju (CMake preuzima JUCE 8.0.4)

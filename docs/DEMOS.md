@@ -1,5 +1,7 @@
 # DRENAZHA – demo snimci
 
+MP3 kopije (256 kbps) svih 13 snimaka su u `docs/demos/`. Originalni 24-bit WAV-ovi se renderuju ponovo komandama `drenazha_render_demos` i `render_demos2`.
+
 Svi snimci su **24-bit / 48 kHz stereo WAV** i nastali su iz DSP jezgra DRENAZHE (`Source/dsp/SynthEngine.h`),
 dakle iz istog koda koji se kompajlira u VST3 / AU / Standalone. Renderuje ih `tools/render_demos.cpp`
 offline (brže od realnog vremena), sa fabričkim presetima i MIDI-jem zapisanim u tom fajlu, pa se svaki
@@ -70,3 +72,19 @@ CRIMSON „Fabrički Motor", 120 BPM, HOLD ON.
 - **Smjer**: UP (0–4 s) → UP/DOWN (4–8 s) → DOWN (8–12 s) → RANDOM (12 s→).
 - **Opseg**: 2 oktave do 8 s, zatim 3.
 - **Kraj**: HOLD se gasi u 15.5 s i arpeđator staje.
+
+---
+
+# Drugi set: sedam najrazličitijih zvukova (`tools/render_demos2.cpp`)
+
+Isti engine, isti način renderovanja i ista završna obrada (vrh najviše −1 dBFS, bez kompresije).
+
+| # | Fajl | Preset | Šta se čuje |
+|---|---|---|---|
+| A1 | DRENAZHA_A1_bunar_sub_dron | COBALT „Duboki Bunar" | Minut sub drona: G1, D2, G2 i F1 jedan preko drugog. Cutoff se otvara 180 → 1080 Hz i vraća, lampa je na punoj toplini |
+| A2 | DRENAZHA_A2_sjaj_dah_i_zamrznuto_sjecanje | VIOLET „Eterski Sjaj" | Sampler „Dah", tri akorda. CHESTITKA! Reverse, +12 st, Octaves, Feedback 60 %, Blend 45 %. Od 27.5 s je ZAMRZNI uključen |
+| A3 | DRENAZHA_A3_glas_formant | JADE „Mahovinasti Glas" | Sample-talasi kroz formant filter. Spora linija A3–G3 preko A2. Channel pressure talasa 1–127 i diže flažolete, cutoff se kreće 0.9–3.3 kHz |
+| A4 | DRENAZHA_A4_zupcanik_industrijski_ritam | CRIMSON „Žarjali Zupčanik" | 110 BPM, 8 taktova. Pulsni šum, diodni filter, lampa. Kratki akordi u sinkopiranom ritmu, cutoff 0.5 → 3 kHz u svakom taktu |
+| A5 | DRENAZHA_A5_zrno_stakleni_arp | JADE „Mahovinasti Zrno" | 84 BPM. Arpeđator RANDOM, 3 oktave, HOLD (Em7 pa Dm7 u 11.4 s). CHESTITKA! Random Pitch +12, Minor Pent., Mod 70 %, 1/8. |
+| A6 | DRENAZHA_A6_okean_zvona_cesalj | COBALT „Duboki Okean" | Sampler „Zvono" kroz češalj filter. Osam rijetkih akorda, rezonanca se kreće 0.55–0.90 |
+| A7 | DRENAZHA_A7_motor_bas_glide | CRIMSON „Žarjali Motor" | 124 BPM, šesnaestine. Uski puls, Glide Legato 60 ms. Poniranje pitch bend-om od −12 st na kraju takta 4 i 8, cutoff sweep, rezonanca 0.7 |
